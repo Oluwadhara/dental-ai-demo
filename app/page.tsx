@@ -422,7 +422,7 @@ export default function Home() {
               {/* Original X-ray */}
 
               <img
-                src={preview}
+                src={preview!}
                 alt="Dental X-ray with Grad-CAM visualization"
                 className="w-full object-contain"
               />
