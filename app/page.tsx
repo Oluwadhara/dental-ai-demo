@@ -118,7 +118,7 @@ export default function Home() {
 
           <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-400">
             Upload a panoramic dental X-ray to demonstrate
-            the proposed AI-assisted diagnostic workflow.
+            the AI-assisted diagnostic workflow.
           </p>
 
         </div>
@@ -475,49 +475,6 @@ export default function Home() {
           </div>
 
         </div>
-
-
-        {/* SYSTEM ARCHITECTURE */}
-
-        <div className="mt-12 rounded-2xl border border-slate-800 bg-slate-900 p-8">
-
-          <h3 className="text-xl font-semibold">
-            Proposed System Architecture
-          </h3>
-
-          <div className="mt-8 grid gap-4 md:grid-cols-5">
-
-            {[
-              "Panoramic X-ray",
-              "Preprocessing",
-              "CNN + ViT",
-              "Disease Classification",
-              "Explainable AI",
-            ].map((item, index) => (
-
-              <div
-                key={item}
-                className="relative rounded-xl border border-slate-700 bg-slate-950 p-5 text-center"
-              >
-
-                <p className="text-sm font-medium">
-                  {item}
-                </p>
-
-                {index < 4 && (
-                  <span className="absolute -right-3 top-1/2 hidden text-cyan-400 md:block">
-                    →
-                  </span>
-                )}
-
-              </div>
-
-            ))}
-
-          </div>
-
-        </div>
-
 
         {/* DISCLAIMER */}
 
