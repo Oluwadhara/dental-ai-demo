@@ -132,6 +132,8 @@ IMPORTANT VISUAL ANALYSIS RULES
 
 Analyze the ENTIRE panoramic X-ray before making a prediction.
 
+- Ignore letters, orientation markers, watermarks, borders, labels, and other non-anatomical markings.
+
 Do NOT immediately classify an image as "Impacted" simply because wisdom
 teeth or third molars are visible.
 
